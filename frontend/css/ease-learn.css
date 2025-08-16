@@ -1,0 +1,184 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+* {
+  font-family: 'Times New Roman', Times, serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f0f0f0;
+  color: black;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* Header - Flex Layout */
+header {
+  background-color: #37AFE1;
+  padding: 20px 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+header a {
+  color: white;
+  text-align: center;
+  padding: 12px;
+  text-decoration: none;
+  font-size: 24px;
+  line-height: 25px;
+  border-radius: 4px;
+}
+
+header a.logo {
+  font-size: 50px;
+  font-weight: bold;
+}
+
+.logo:hover {
+  background-color: transparent;
+  color: white;
+}
+
+header a:hover {
+  background-color: #fff;
+  color: #37AFE1;
+}
+
+header a.active {
+  background-color: #006BFF;
+  color: white;
+}
+
+.header-right {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.container h2 {
+  font-size: 2.5em;
+  color: white;
+}
+
+
+.role-selection {
+  align-items: center;
+  background: white;
+  animation-name: role-animation;
+  animation-duration: 3s;
+  animation-fill-mode: both;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 20px;
+  margin: 10px;
+  border: none;
+  border-radius: 40px;
+  box-shadow: 10px 10px 6px 10px rgba(0, 0, 0, 0.4);
+}
+
+
+@keyframes role-animation {
+  from { background: white; }
+  to { background: #006BFF; }
+}
+
+.role {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  padding: 20px;
+  text-align: center;
+  flex: 1 1 280px;
+  max-width: 350px;
+}
+
+.role:hover {
+  transform: scale(1.2);
+  border: 1px solid #37AFE1;
+  box-shadow: 0px 0px 10px 10px rgba(55, 175, 225, 0.5);
+  transition: 0.3s;
+}
+
+.role img {
+  width: 50%;
+  border-radius: 10px;
+}
+
+.role h3 {
+  font-size: 1.5em;
+  color: #006BFF;
+}
+
+.role p {
+  font-size: 1.1em;
+  color: black;
+}
+
+/* Buttons */
+button {
+  width: 100%;
+  height: 45px;
+  margin-top: 10px;
+  background: #032e6b;
+  border: none;
+  outline: none;
+  border-radius: 40px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  cursor: pointer;
+  font-size: 17px;
+  color: #fff;
+  font-weight: 400;
+}
+
+button:hover {
+  background: #37AFE1;
+  transition: 0.3s;
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 900px) {
+  header a.logo {
+    font-size: 36px;
+  }
+}
+
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .header-right {
+    justify-content: flex-start;
+    width: 100%;
+  }
+}
+
+@media (max-width: 600px) {
+  .role-selection {
+    padding: 10px;
+    border-radius: 20px;
+  }
+
+  .role {
+    max-width: 100%;
+  }
+
+  .role img {
+    width: 70%;
+  }
+}

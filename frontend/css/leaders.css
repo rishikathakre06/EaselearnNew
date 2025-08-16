@@ -1,0 +1,372 @@
+@media (max-width: 600px) {
+	.boards-grid {
+		margin: 1rem 5px;
+		grid-template-columns: 1fr;
+		gap: 1rem;
+		display: flex;
+		justify-items: center;
+	}
+	.board-box {
+		font-size: 1.1rem;
+		min-height: 70px;
+		min-width: 400px;
+		/* padding: 1rem 0.5rem; */
+		
+	}
+	.logo {
+		font-size: 1.1rem;
+		margin-right: 0.5rem;
+	}
+	.footer-container {
+		flex-direction: column !important;
+		padding: 0 10px;
+	}
+	.footer-section {
+		margin: 10px 0 !important;
+		align-items: stretch;
+	}
+	.navbar, .nav {
+		flex-direction: column !important;
+		align-items: flex-start !important;
+		padding: 0.5rem 0.5rem !important;
+		
+	}
+	.nav-links {
+		flex-direction: column !important;
+		gap: 0.5rem !important;
+		width: 100% !important;
+		margin-left: 10px;
+		display:flex;
+		text-align: center;
+	}
+	.nav-links a{
+		margin-left: 20px;
+
+
+	}
+	.back,.logo{
+		display:flex;
+		text-align: center;
+		
+	}
+}
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-family: 'Times New Roman', Times, serif;
+
+
+}
+.nav {
+	background: #1a1f36;
+	display: flex;
+	padding: 1rem 0;
+	justify-content: center;
+	justify-items: center;
+}
+
+.nav-links {
+	display: flex;
+	gap: 1.5rem;
+	margin-left: 10px;
+		margin-top: 13px;
+
+
+}
+
+.nav-links a {
+	color: white;
+	text-decoration: none;
+	font-size: 1.3rem;
+	font-weight: 500;
+	padding: 0.5rem 0;
+	border-radius: 4px;
+	transition: background 0.2s, color 0.2s;
+	background: transparent;
+	padding-right: 20px;
+	
+	
+}
+
+.nav-links {
+	display: flex;
+	gap: 2rem;
+	margin-left: auto;
+}
+
+.nav a:hover {
+	background: skyblue;
+	color: black;
+	
+
+}
+nav a:focus{
+    background:skyblue ;
+    color:black;
+}
+/* nav a:focus{
+    background:#a29999 ;
+    color: #a29999;
+} */
+
+
+.boards-grid {
+	display: grid;
+	grid-template-columns: repeat(4, 1fr);
+	gap: 2rem;
+	margin: 2rem 200px;
+	max-width: 1600px;
+	min-width: 500px;
+	padding: 0;
+	min-height: 400px;
+ }
+
+.board-box {
+	box-sizing: border-box;
+	/* background: skyblue; */
+	border-radius: 12px;
+	padding: 1rem 1rem 2.5rem 1rem;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: flex-start;
+	font-size: 1.5rem;
+	min-height: 260px;
+	transition: transform 0.2s, box-shadow 0.2s;
+	cursor: pointer;
+}
+.board-box .image {
+	width: 100%;
+	height: 180px;
+	margin-bottom: 1.5rem;
+	display: flex;
+	align-items: flex-start;
+	justify-content: center;
+	color: black;
+	overflow: hidden;
+}
+.board-box .image img {
+	width: 100%;
+	height: 100%;
+	object-fit: contain;
+	display: block;
+	margin: 0;
+	padding: 0;
+}
+.board-box a {
+	margin-top: auto;
+	font-size: 1.rem;
+	color: #0e0e0e;
+	text-decoration: none;
+	font-weight: 600;
+	display: block;
+	background: none;
+	border: none;
+	padding: 0.3rem 0;
+	transition: color 0.2s;
+}
+.board-box a:hover {
+	color: #0056b3;
+	text-decoration: underline;
+}
+/* .board-box:hover {
+	transform: translateY(-6px) scale(1.04);
+	background: #ccecac; */
+/* } */ 
+
+
+.logo{
+	font-size: 1.5rem;
+	color: white;
+	display: flex;
+	margin-bottom: 5px;
+	align-content: center;
+	justify-content: center;
+	align-items: center;
+}
+.back{
+		font-size: 2.5rem;
+		margin-left: 50px;
+		margin-top: 50px;
+		text-decoration: none;
+		color: black;
+
+}
+.footer {
+	background: #1a1f36;
+	color: black;
+	width: auto;
+}
+
+.footer-container {
+	display: grid;
+	grid-template-columns: repeat(4, 1fr);
+	gap: 2rem;
+	margin: 0 auto;
+	color: white;
+	padding: 2rem 1rem 1rem 1rem;
+}
+
+.footer-section {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	min-width: 0;
+	color: white;
+}
+.footer-section h2 {
+	font-size: 1.2rem;
+	margin-bottom: 1rem;
+}
+.footer-section ul {
+	list-style: none;
+	padding: 0;
+	margin: 0;
+}
+.footer-section ul li {
+	margin-bottom: 0.5rem;
+	
+}
+.footer-section a {
+	color: white;
+	text-decoration: none;
+	transition: color 0.2s;
+	
+}
+.footer-section a:hover {
+	color: skyblue;
+		text-decoration: none;
+
+}
+.footer-bottom {
+	text-align: center;
+	padding: 0.5rem 0;
+	font-size: 1rem;
+	background: #1e2645;
+	color: white;
+	margin-left: calc(-50vw + 50%);
+}
+@media (max-width: 900px) {
+	.footer-container {
+		grid-template-columns: repeat(2, 1fr);
+		gap: 1.5rem;
+	}
+}
+@media (max-width: 600px) {
+	.footer-container {
+		grid-template-columns: 1fr;
+		gap: 1rem;
+	}
+	.footer-section {
+		align-items: stretch;
+	}
+}
+    
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 0 30px;
+}
+.footer-section {
+    flex: 1 1 200px;
+    margin: 10px;
+}
+.footer-section a {
+	
+    text-decoration: none;
+}
+.footer-section a:hover {
+    text-decoration: underline;
+}
+ .contact{
+	gap: 0.5em;}
+
+	.social{
+	font-size: 1.5rem;
+		display: inline-block;
+	}
+	.social a{
+		margin-right: 1.5rem;
+
+	}
+	.quick_links{
+		display: flex;
+		justify-content: center;
+	}
+.footer-bottom {
+    text-align: center;
+    padding: 10px;
+    border-top: 1px solid #444;
+    margin-top: 10px;
+}
+@media (max-width: 1200px) {
+	.boards-grid {
+		margin: 2rem 20px;
+		grid-template-columns: repeat(2, 1fr);
+		gap: 1.5rem;
+	}
+	.board-box {
+		font-size: 1.5rem;
+		min-height: 160px;
+		padding: 1.5rem 0.5rem;
+	}
+	
+}
+
+@media (max-width: 700px) {
+	.boards-grid {
+		margin: 1rem 5px;
+		grid-template-columns: 1fr;
+		gap: 1rem;
+	}
+	.board-box {
+		font-size: 1.1rem;
+		min-height: 90px;
+		padding: 1rem 0.5rem;
+	}
+	
+}
+.search-container {
+    position: absolute;
+    top: 110px;
+    right: 20px;
+    display: flex;
+    align-items: center;
+    background: white;
+    border-radius: 20px;
+    padding: 5px 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+.search-container input {
+    border: none;
+    outline: none;
+    padding: 8px 12px;
+    border-radius: 20px;
+    font-size: 14px;
+    width: 200px;
+}
+
+.search-container button {
+    background: #007bff;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    margin-left: 5px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.search-container button:hover {
+    background: #0056b3;
+}
+
+.highlight {
+    background-color: yellow;
+    font-weight: bold;
+}
